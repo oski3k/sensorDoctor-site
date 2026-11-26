@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jak SensorDoctor przetwarza dane czujników Bluetooth i raporty diagnostyczne.">
+  <title>Polityka prywatności · SensorDoctor</title>
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="brand">SensorDoctor</span>
+      <nav aria-label="Język">
+        <a href="../" lang="en" hreflang="en">English</a>
+        <span aria-current="page">Polski</span>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Polityka prywatności</h1>
+    <p class="date">Obowiązuje od <time datetime="2026-11-26">26 listopada 2026 r.</time></p>
+    <p class="summary">SensorDoctor używa Bluetooth, aby sprawdzić, jak komunikują się pobliskie czujniki sportowe. Podczas zwykłego korzystania z aplikacji odczyty czujników i raporty diagnostyczne pozostają na Twoim urządzeniu. Aplikacja działa bez konta.</p>
+
+    <div class="policy">
+      <section>
+        <h2>Bluetooth i dane z czujników</h2>
+        <p>Po rozpoczęciu skanowania aplikacja odczytuje komunikaty Bluetooth Low Energy, aby znaleźć pobliskie czujniki. Komunikaty mogą zawierać nazwę urządzenia, jego identyfikator w systemie, obsługiwane usługi Bluetooth i siłę sygnału. Tryb demonstracyjny używa danych symulowanych i działa bez dostępu do Bluetooth.</p>
+        <p>Po połączeniu ze zgodnym czujnikiem aplikacja może odczytywać tętno, kadencję pedałowania, prędkość obrotową koła, moc kolarską, poziom baterii i siłę sygnału Bluetooth. Może także odczytać producenta, model i wersję oprogramowania układowego, jeśli czujnik je udostępnia. Aplikacja wyświetla te odczyty, a podczas testu czujnika tętna podsumowuje niezawodność połączenia.</p>
+        <p>Android 12 i nowsze wersje używają uprawnienia „Urządzenia w pobliżu” do skanowania i łączenia. Starsze wersje Androida mogą wymagać uprawnienia do lokalizacji, aby skanować urządzenia Bluetooth. SensorDoctor używa tego uprawnienia do skanowania Bluetooth i nie odczytuje ani nie zapisuje Twojego położenia. W systemie iOS aplikacja prosi o dostęp do Bluetooth. Uprawnienia możesz cofnąć w ustawieniach urządzenia.</p>
+      </section>
+      <section>
+        <h2>Zapisywanie i udostępnianie danych</h2>
+        <p>Po zakończeniu testu czujnika tętna aplikacja zapisuje podsumowanie w lokalnej bazie danych. Raport może zawierać identyfikator utworzony na urządzeniu, nazwę czujnika, datę i czas trwania testu, informację o użyciu rzeczywistego lub symulowanego czujnika oraz wyniki zbiorcze, takie jak statystyki tętna i jakość połączenia. Ustawienia języka i wyglądu również są zapisywane lokalnie.</p>
+        <p>Raporty nie zawierają adresów Bluetooth, surowych pakietów, pojedynczych odczytów tętna, bieżących odczytów kolarskich ani informacji o producencie, modelu i oprogramowaniu układowym. Raporty i ustawienia są przechowywane na urządzeniu. Aplikacja nie wysyła tych danych do dewelopera ani osób trzecich. Nie ma synchronizacji w chmurze, reklam ani analityki. Kopia zapasowa aplikacji na Androidzie jest wyłączona. Pozostałe mechanizmy tworzenia kopii i przenoszenia danych zależą od systemu i jego ustawień.</p>
+      </section>
+      <section>
+        <h2>Przechowywanie i usuwanie danych</h2>
+        <p>Raporty i ustawienia pozostają na urządzeniu do czasu ich usunięcia. Możesz:</p>
+        <ul>
+          <li>Otworzyć raport w zakładce <strong>Historia</strong> i wybrać <strong>Usuń raport</strong>.</li>
+          <li>Otworzyć <strong>Ustawienia</strong> i wybrać <strong>Usuń wszystkie dane lokalne</strong>, aby usunąć zapisane raporty i przywrócić domyślne ustawienia.</li>
+          <li>Odinstalować aplikację, aby usunąć dane zapisane przez zainstalowaną aplikację.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Odwiedzanie tej strony</h2>
+        <p>Ta strona nie używa analityki ani śledzących plików cookie. Stronę hostuje GitHub Pages, który zapisuje adresy IP odwiedzających w celach bezpieczeństwa. Szczegóły opisuje <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">polityka prywatności GitHuba</a>.</p>
+      </section>
+      <section>
+        <h2>Kontakt w sprawie prywatności</h2>
+        <p>Twórcą SensorDoctor jest Oskar Śledź. W sprawie prywatności napisz na <a href="mailto:hello@oskarsledz.pl">hello@oskarsledz.pl</a>. Jeśli skontaktujesz się z deweloperem, Twój adres e-mail i treść wiadomości zostaną wykorzystane do obsługi zgłoszenia.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
